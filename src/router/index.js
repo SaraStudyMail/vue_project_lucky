@@ -8,6 +8,10 @@ const router = createRouter({
     { path : '/users/:id', name : 'user', component: ()=> import('../views/UserView.vue')},
     { path : '/:pathMatch(.*)*', component: () => import('../views/NotFoundView.vue')},
     { path : '/about', name : 'about', component: ()=> import('../views/AboutView.vue')},
+    { path : '/contact', name : 'contact', component: ()=> import('../views/ContactView.vue')},
+
+    { path : '/login', name : 'login', component: ()=> import('../views/LoginView.vue')},
+    { path : '/register', name : 'register', component: ()=> import('../views/RegisterView.vue')},
   ],
 })
 
