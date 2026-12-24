@@ -1,13 +1,9 @@
-<template>
-    <div>
-        UserView
-    </div>
-</template>
-
-<script setup lang="ts">
-
+<script setup>
+import { useRoute } from 'vue-router'
+const route = useRoute()
 </script>
 
-<style scoped>
-
-</style>
+<template>
+    <h1>User List</h1>
+    <p>User ID: {{ route.params.id }}</p>
+</template>
